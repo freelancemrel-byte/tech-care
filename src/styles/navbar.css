@@ -1,0 +1,175 @@
+.navbar {
+    position: relative;
+    margin: 10px 20px;
+    padding: 5px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    background: #FFFFFF;
+    border-radius: 70px;
+}
+
+.navbar_toggle {
+    display: none;
+    flex-shrink: 0;
+    align-items: center;
+    justify-content: center;
+    background: none;
+    border: none;
+    padding: 8px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.navbar_toggle:hover {
+    background: var(--activestate_bg_2);
+}
+
+.navbar_brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.navbar_brand img {
+    width: 211px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.navbar_links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    flex: 1;
+    min-width: 0;
+    height: 63px;
+}
+
+.navbar_link_item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 20px;
+    border-radius: 41px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.navbar_link_item:hover {
+    background: var(--activestate_bg_1);
+}
+
+.navbar_icon {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+}
+
+.navbar_avatar {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.navbar_link_item span,
+.navbar_user_name {
+    font: normal normal bold 14px/19px Manrope;
+    color: #072635;
+}
+
+.navbar_user_role {
+    font: normal normal normal 14px/19px Manrope;
+    color: #707070;
+}
+
+.navbar_user {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.navbar_user_info {
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar_divider {
+    width: 2px;
+    height: 40px;
+    background: var(--unnamed-color-ededed);
+    margin: 0 20px;
+}
+
+.navbar_user_actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Hamburger | logo | user */
+@media (max-width: 1200px) {
+    .navbar_toggle {
+        display: flex;
+    }
+
+    .navbar_brand {
+        flex: 1;
+        min-width: 0;
+    }
+
+    .navbar_brand img {
+        width: auto;
+        max-width: 100%;
+        height: 40px;
+    }
+
+    .navbar_links {
+        display: none;
+        position: absolute;
+        top: calc(100% + 10px);
+        left: 0;
+        right: 0;
+        height: auto;
+        flex: none;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 4px;
+        padding: 12px;
+        background: #FFFFFF;
+        border-radius: 30px;
+        box-shadow: 0 8px 24px rgba(7, 38, 53, 0.12);
+        z-index: 100;
+    }
+
+    .navbar_links.open {
+        display: flex;
+    }
+
+    .navbar_divider {
+        margin: 0 10px;
+    }
+}
+
+@media (max-width: 640px) {
+    .navbar {
+        margin: 8px 10px;
+        padding: 5px 12px;
+    }
+
+    .navbar_brand img {
+        height: 32px;
+    }
+
+    .navbar_user_info,
+    .navbar_divider,
+    .navbar_user_actions {
+        display: none;
+    }
+}
